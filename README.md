@@ -1,34 +1,6 @@
 <div align="center">
-<svg width="720" height="168" viewBox="0 0 720 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ovax">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#7c3aed"/>
-      <stop offset="55%" stop-color="#a259ff"/>
-      <stop offset="100%" stop-color="#e879f9"/>
-    </linearGradient>
-    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
-      <feGaussianBlur stdDeviation="3.2" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="720" height="168" rx="18" fill="#0b0710"/>
-  <rect x="1" y="1" width="718" height="166" rx="17" fill="none" stroke="#a259ff" stroke-opacity="0.45"/>
-  <g stroke="#a259ff" stroke-opacity="0.18" fill="none">
-    <path d="M0 28 H720"><animate attributeName="stroke-opacity" values="0.05;0.35;0.05" dur="3.2s" repeatCount="indefinite"/></path>
-    <path d="M0 84 H720"><animate attributeName="stroke-opacity" values="0.22;0.05;0.22" dur="4.1s" repeatCount="indefinite"/></path>
-    <path d="M0 140 H720"><animate attributeName="stroke-opacity" values="0.08;0.28;0.08" dur="2.6s" repeatCount="indefinite"/></path>
-  </g>
-  <circle cx="78" cy="84" r="28" fill="none" stroke="url(#g)" stroke-width="2">
-    <animate attributeName="r" values="26;32;26" dur="2.8s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;0.45;1" dur="2.8s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="78" cy="84" r="6" fill="#a259ff"/>
-  <rect x="560" y="70" width="120" height="8" rx="4" fill="#1a1028">
-    <rect width="0" height="8" rx="4" fill="#a259ff">
-      <animate attributeName="width" values="12;108;40;108" dur="3.6s" repeatCount="indefinite"/>
-    </rect>
-  </rect>
-</svg>
+
+<img src="banner.svg" alt="ovax banner" width="720"/>
 
 <h1 align="center">hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> I'm Ovax</h1>
 
@@ -40,24 +12,10 @@
 <br/>
 <sub>i love lain 💗</sub>
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="ocean-sunset.dark.svg" alt="ocean sunset" width="560"/>
 
-<div align="center">
-<svg width="100%" height="18" viewBox="0 0 800 18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <defs>
-    <linearGradient id="d" x1="0" x2="1">
-      <stop offset="0%" stop-color="#a259ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#a259ff"/>
-      <stop offset="100%" stop-color="#a259ff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect y="8" width="800" height="1.5" fill="url(#d)"/>
-  <circle r="3" cy="8.7" fill="#e879f9">
-    <animate attributeName="cx" values="40;760;40" dur="7s" repeatCount="indefinite"/>
-  </circle>
-</svg>
 </div>
 
 ## About Me
@@ -105,14 +63,5 @@
 </p>
 
 <div align="center">
-<svg width="120" height="36" viewBox="0 0 120 36" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-  <text x="60" y="24" text-anchor="middle" fill="#a259ff" font-family="Consolas, monospace" font-size="13" letter-spacing="4">ovax</text>
-  <rect x="18" y="30" width="84" height="1" fill="#a259ff" opacity="0.5">
-    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.2s" repeatCount="indefinite"/>
-  </rect>
-</svg>
-
-<br/>
-
-<img src="https://media.tenor.com/wv7Rwz7ePHQAAAAi/lain-iwakura.gif" width="220" alt="lain"/>
+  <img src="https://media.tenor.com/wv7Rwz7ePHQAAAAi/lain-iwakura.gif" width="220" alt="lain"/>
 </div>
