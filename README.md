@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="ocean-sunset.dark.svg" alt="ocean sunset" width="560"/>
+<img src="ocean-sunset.dark.gif" alt="ocean sunset" width="560"/>
 
 </div>
 
