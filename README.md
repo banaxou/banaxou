@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="ovax banner" width="720"/>
-
-<h1 align="center">hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> I'm Ovax</h1>
+<h1 align="center">hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> I'm <img src="banner.svg" alt="ovax banner" width="100" style="vertical-align: middle;"/></h1>
 
 <br/>
 
@@ -14,7 +12,7 @@
 
 <br/><br/>
 
-<img src="ocean-sunset.dark.gif" alt="ocean sunset" width="560"/>
+<img src="ascii-rest-ocean-sunset.gif" alt="ocean sunset"/>
 
 </div>
 
