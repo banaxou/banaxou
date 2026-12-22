@@ -8,7 +8,7 @@
 <img src="https://media.tenor.com/A-Cc_uGZVQEAAAAi/lain-serial-experiments-lain.gif" width="92" height="92" alt="lain"/>
 
 <br/>
-<sub>i love lain 💗</sub>
+<h1>i love lain 💗</h1>
 
 <br/><br/>
 
